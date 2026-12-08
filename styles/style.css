@@ -11,15 +11,15 @@
   gap: 32px;
 }
 
-.header__links-list-item_no-bullit {
-  list-style: none;
-}
-
 .header__links-list-item {
   font-size: 18px;
   list-style: circle;
   line-height: 1;
   color: #000000;
+}
+
+.header__links-list-item_no-bullit {
+  list-style: none;
 }
 
 .header__logo {
